@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Pangasinan Heritage Guide",
+    "slug": "pangasinan-heritage-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "com.student.pangasinanheritage" }
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "hundred-islands",
+    "name": "Hundred Islands National Park",
+    "location": "Alaminos City",
+    "category": "Natural",
+    "summary": "A scatter of small limestone islands in the Lingayen Gulf.",
+    "description": "Hundred Islands is a protected area of more than a hundred small islands off Alaminos City. Visitors hire boats at Lucap Wharf for island hopping, swimming, snorkeling and viewpoints.",
+    "contact": "Alaminos City Tourism Office"
+  },
+  {
+    "slug": "bolinao-lighthouse",
+    "name": "Cape Bolinao Lighthouse",
+    "location": "Patar, Bolinao",
+    "category": "Historical",
+    "summary": "An early twentieth century lighthouse watching over the West Philippine Sea.",
+    "description": "Built in 1905 during the American colonial period, the Cape Bolinao Lighthouse stands on Punta Piedra Point and has long guided ships along the western coast of Luzon.",
+    "contact": "Bolinao Municipal Tourism Office"
+  },
+  {
+    "slug": "balungao-hot-spring",
+    "name": "Balungao Hot and Cold Springs",
+    "location": "Balungao",
+    "category": "Natural",
+    "summary": "Spring pools at the foot of Mount Balungao.",
+    "description": "The springs near Mount Balungao are a popular inland stop for relaxing in warm and cool pools, often combined with hilltop activities in the same area.",
+    "contact": "Balungao Municipal Tourism Office"
+  },
+  {
+    "slug": "manaoag-basilica",
+    "name": "Minor Basilica of Our Lady of Manaoag",
+    "location": "Manaoag",
+    "category": "Religious",
+    "summary": "One of the best known pilgrimage churches in the Philippines.",
+    "description": "The shrine of Our Lady of the Rosary of Manaoag, cared for by the Dominicans, draws pilgrims throughout the year, especially on weekends, Holy Week and in October.",
+    "contact": "Manaoag Basilica parish office"
+  },
+  {
+    "slug": "provincial-capitol",
+    "name": "Pangasinan Provincial Capitol",
+    "location": "Lingayen",
+    "category": "Historical",
+    "summary": "A neoclassical seat of government near the Lingayen Gulf.",
+    "description": "Constructed in the late 1910s under the American administration, the Capitol is known for its neoclassical columns and symmetrical design. It is close to Lingayen Beach and the war memorial park.",
+    "contact": "Pangasinan Provincial Tourism Office"
+  },
+  {
+    "slug": "patar-beach",
+    "name": "Patar White Beach",
+    "location": "Patar, Bolinao",
+    "category": "Natural",
+    "summary": "A light sand beach known for clear water and sunsets.",
+    "description": "Patar is a long stretch of light colored sand on the western side of Bolinao, a short ride from the lighthouse, and a favorite place to watch the sunset.",
+    "contact": "Bolinao Municipal Tourism Office"
+  }
+]
